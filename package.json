@@ -1,0 +1,15 @@
+{
+  "name": "calculadora-jest",
+  "version": "1.0.0",
+  "description": "Proyecto de práctica con pruebas automatizadas usando Jest",
+  "main": "calculadora.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "keywords": ["jest", "testing", "calculadora"],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "jest": "^29.7.0"
+  }
+}
